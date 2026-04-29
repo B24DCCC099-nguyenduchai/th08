@@ -25,6 +25,45 @@
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/blog',
+		name: 'Blog',
+		icon: 'BookOutlined',
+		routes: [
+			{
+				path: '/blog',
+				name: 'Trang chủ',
+				component: './Blog',
+			},
+			{
+				path: '/blog/about',
+				name: 'Giới thiệu',
+				component: './Blog/About',
+			},
+			{
+				path: '/blog/detail/:slug',
+				name: 'Chi tiết bài viết',
+				component: './Blog/Detail',
+				hideInMenu: true,
+			},
+			{
+				path: '/blog/admin',
+				name: 'Quản lý',
+				routes: [
+					{
+						path: '/blog/admin/posts',
+						name: 'Bài viết',
+						component: './Blog/Admin/Posts',
+					},
+					{
+						path: '/blog/admin/tags',
+						name: 'Thẻ',
+						component: './Blog/Admin/Tags',
+					},
+				],
+			},
+		],
+	},
+	{
 		path: '/gioi-thieu',
 		name: 'About',
 		component: './TienIch/GioiThieu',
